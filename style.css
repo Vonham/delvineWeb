@@ -366,3 +366,5 @@ footer .social-links a:hover { background-color: var(--primary-accent); transfor
         margin-bottom: 0.5rem;
     }
 }
+/* Korean line breaks at word boundaries in hero */
+#hero h1, #hero .subtitle { word-break: keep-all; }
